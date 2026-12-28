@@ -36,6 +36,4 @@ As verificações foram executadas com requisições HTTP ao Apache do XAMPP, us
 
 O Git local do XAMPP tinha um histórico diferente do GitHub. A atualização do repositório parte da versão de cadastro publicada no GitHub.
 
-A implementação do login e do logout e a execução do roteiro de testes foram realizadas com auxílio do Codex.
-
 As contribuições individuais dos integrantes ainda precisam ser confirmadas pelo grupo para o relatório oficial.
