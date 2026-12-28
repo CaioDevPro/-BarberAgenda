@@ -83,5 +83,6 @@ function escapar($valor) {
         </p>
         <button type="submit">Cadastrar</button>
     </form>
+    <p><a href="login.php">Entrar</a></p>
 </body>
 </html>
